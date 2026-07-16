@@ -13,17 +13,11 @@ A beautiful, feature-rich command-line tool for your daily information needs.
 
 ## Installation
 
-### Quick Install
-
-```bash
-pip install today-cli
-```
-
 ### From Source
 
 ```bash
-git clone https://github.com/yourusername/today
-cd today
+git clone https://github.com/srmmushi/Today
+cd Today
 pip install -e .
 ```
 
@@ -143,7 +137,7 @@ today/
 ## Testing
 
 ```bash
-python -m pytest today/tests/ -v
+python -m pytest tests/ -v
 ```
 
 ## License

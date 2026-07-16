@@ -13,14 +13,6 @@ A beautiful, feature-rich command-line tool for your daily information needs.
 
 ## Installation
 
-### From Source
-
-```bash
-git clone https://github.com/srmmushi/Today
-cd Today
-pip install -e .
-```
-
 ### Using Install Script
 
 ```bash

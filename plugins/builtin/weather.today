@@ -1,0 +1,18 @@
+[plugin]
+name = "weather"
+version = "1.0.0"
+description = "Weather forecast, alerts, AQI, and activity suggestions with multi-source support"
+author = "Today CLI"
+module = "plugins.builtin.weather"
+enabled = true
+
+[dependencies]
+python = ">=3.8"
+requires = ["requests"]
+
+[permissions]
+network = true
+filesystem = false
+
+[config]
+source = "auto"

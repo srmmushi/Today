@@ -1,0 +1,19 @@
+# Build
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Cache
+.today/
+*.egg-info/
+
+# Environment
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp

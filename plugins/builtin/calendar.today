@@ -1,0 +1,18 @@
+[plugin]
+name = "calendar"
+version = "1.0.0"
+description = "Display monthly calendar with lunar dates, time zone, and region info"
+author = "Today CLI"
+module = "plugins.builtin.calendar"
+enabled = true
+
+[dependencies]
+python = ">=3.8"
+requires = ["lunardate", "ephem"]
+
+[permissions]
+network = false
+filesystem = false
+
+[config]
+week_start = "monday"

@@ -1,0 +1,18 @@
+[plugin]
+name = "ascii_art"
+version = "1.0.0"
+description = "Render ASCII art banners using figlet fonts with gradients and effects"
+author = "Today CLI"
+module = "plugins.builtin.ascii_art"
+enabled = true
+
+[dependencies]
+python = ">=3.8"
+requires = ["pyfiglet"]
+
+[permissions]
+network = false
+filesystem = false
+
+[config]
+default_font = "tarty1"

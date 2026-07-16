@@ -1,0 +1,17 @@
+[plugin]
+name = "fortune"
+version = "1.0.0"
+description = "Daily fortune, zodiac, lucky numbers, and advice based on classical algorithms"
+author = "Today CLI"
+module = "plugins.builtin.fortune"
+enabled = true
+
+[dependencies]
+python = ">=3.8"
+
+[permissions]
+network = false
+filesystem = false
+
+[config]
+algorithm = "classical"

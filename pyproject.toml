@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "today-cli"
+version = "1.0.0"
+description = "Today - A beautiful CLI tool for your daily information"
+readme = "README.md"
+authors = [
+    {name = "Today Contributors"}
+]
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = [
+    "art>=5.0",
+    "click>=8.0.0",
+    "requests>=2.28.0",
+    "pyyaml>=6.0",
+    "toml>=0.10.0",
+    "colorama>=0.4.0",
+    "rich>=13.0.0",
+    "python-dateutil>=2.8.0",
+    "pytz>=2023.0",
+    "lunardate>=0.1.0",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Utilities",
+    "Topic :: Desktop Environment :: Time Management",
+]
+
+[project.scripts]
+today = "__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["*"]

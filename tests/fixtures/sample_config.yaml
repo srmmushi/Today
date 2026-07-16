@@ -1,0 +1,23 @@
+today:
+  display:
+    font: "tarty1"
+    color_theme: "auto"
+    show_icons: true
+    show_lunar: true
+  weather:
+    enabled: true
+    default_city: "Beijing"
+    unit: "celsius"
+    api_key: ""
+  fortune:
+    algorithm: "classical"
+    show_advice: true
+    detail_level: "normal"
+  calendar:
+    week_start: "monday"
+    highlight_today: true
+    show_week_numbers: false
+  ascii_art:
+    gradient_enabled: true
+    gradient_colors: ["red", "yellow", "green", "cyan", "blue", "magenta"]
+    line_width: 80
